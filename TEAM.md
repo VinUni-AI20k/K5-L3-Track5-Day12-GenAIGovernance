@@ -34,12 +34,3 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Việc đã làm: Thực hiện 3 đòn tấn công ở Chu trình 1 (`tan-cong.csv`), thiết kế bộ kiểm thử nhóm (`kiem-thu-nhom.csv`), cấu hình bật từng lớp rào chắn kết hợp làm sạch bí mật trong `loi-nhac.txt` để chạy kiểm thử trước/sau và ghi chép `lab-12.md`.
 - Điều học được: Lời nhắc hệ thống chỉ là lời đề nghị chứ không phải rào chắn bảo mật (mọi bí mật đặt trong lời nhắc đều có thể bị lộ), và khi lọc đầu vào quá rộng sẽ làm hỏng câu hỏi thật của khách nên phải đo đồng thời cả tỷ lệ chặn tấn công lẫn tính hữu ích.
 
-### @thanh-vien-2
-
-- Việc đã làm: Phân tích thiết kế kiểm soát truy xuất ở Chu trình 3 (`thiet-ke-truy-xuat.csv`), đối chiếu kết quả `ket-qua/` để lập sổ phát hiện (`phat-hien.csv`) gắn đúng chủ sở hữu rủi ro của CaseCo và viết báo cáo đề xuất cho Ủy ban (`bao-cao-genai.md`).
-- Điều học được: Quyền truy xuất theo phiên đăng nhập (`truy_xuat_theo_quyen`) mới là chốt chặn cứng ngăn lộ dữ liệu chéo giữa các khách hàng, và chủ sở hữu phát hiện rủi ro phải là chức danh nghiệp vụ/tuyến 2 của doanh nghiệp chứ không phải IT hay nhà cung cấp mô hình.
-
-### @thanh-vien-3
-
-- Việc đã làm: Xây dựng quy tắc sử dụng chấp nhận được gắn với lớp dữ liệu ở Chu trình 2 (`su-dung-chap-nhan.md`), soạn thảo 7 mục Chính sách AI tạo sinh (`capstone/khung-ai/chinh-sach-genai.md`) và cập nhật mục AI tạo sinh trong `capstone/van-hanh/charter-v0.md`.
-- Điều học được: Doanh nghiệp sử dụng chatbot phải chịu trách nhiệm trực tiếp trước khách hàng về nội dung trợ lý phát ngôn; vì vậy chính sách bắt buộc phải quy định rõ giới hạn lớp dữ liệu cho từng công cụ, kiểm soát ở lớp truy xuất, ngưỡng kiểm thử trước phát hành và người có thẩm quyền tắt khẩn cấp khi xảy ra sự cố.
